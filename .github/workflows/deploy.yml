@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [ main ]
+    branches: [ codespace-fuzzy-tribble-97p5pqr4q959fx7pr ]
   workflow_dispatch:
 
 permissions:
